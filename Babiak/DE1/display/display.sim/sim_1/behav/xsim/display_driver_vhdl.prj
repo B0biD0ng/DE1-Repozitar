@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../display.srcs/sources_1/imports/new/bin2seg.vhd" \
+"../../../../display.srcs/sources_1/imports/DE1/counter/counter.srcs/sources_1/new/clk_en.vhd" \
+"../../../../display.srcs/sources_1/imports/DE1/counter/counter.srcs/sources_1/new/counter.vhd" \
+"../../../../display.srcs/sources_1/new/display_driver.vhd" \
+
+# Do not sort compile order
+nosort

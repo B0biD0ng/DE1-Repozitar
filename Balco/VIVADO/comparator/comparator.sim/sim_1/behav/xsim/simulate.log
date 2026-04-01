@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+Note: Test Start
+Time: 0 ps  Iteration: 0  Process: /tb_comparator/stimuli  File: C:/Users/270915/VIVADO/comparator/comparator.srcs/sim_1/new/tb_comparator.vhd
+Error: simulation ERROR! 1011
+Time: 230 ns  Iteration: 0  Process: /tb_comparator/stimuli  File: C:/Users/270915/VIVADO/comparator/comparator.srcs/sim_1/new/tb_comparator.vhd

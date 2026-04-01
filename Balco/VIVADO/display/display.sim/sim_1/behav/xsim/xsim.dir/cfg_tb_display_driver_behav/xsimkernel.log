@@ -1,0 +1,4 @@
+Running: xsim.dir/cfg_tb_display_driver_behav/xsimk.exe -simmode gui -wdb cfg_tb_display_driver_behav.wdb -simrunnum 0 -socket 58619
+Design successfully loaded
+Design Loading Memory Usage: 10216 KB (Peak: 10216 KB)
+Design Loading CPU Usage: 46 ms

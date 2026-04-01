@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../demorgen.srcs/sources_1/new/demorgen.vhd" \
+"../../../../demorgen.srcs/sim_1/new/tb_demorgen.vhd" \
+
+# Do not sort compile order
+nosort

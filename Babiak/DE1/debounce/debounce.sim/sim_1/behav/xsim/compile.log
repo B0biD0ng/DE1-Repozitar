@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/272015/Desktop/DE1/debounce/debounce.srcs/sim_1/new/debounce_tb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_debounce'
+ERROR: [VRFC 10-4982] syntax error near 'stimuli' [C:/Users/272015/Desktop/DE1/debounce/debounce.srcs/sim_1/new/debounce_tb.vhd:77]
+INFO: [VRFC 10-8704] VHDL file 'C:/Users/272015/Desktop/DE1/debounce/debounce.srcs/sim_1/new/debounce_tb.vhd' is ignored due to errors

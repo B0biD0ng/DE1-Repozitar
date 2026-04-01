@@ -1,0 +1,11 @@
+Time resolution is 1 ps
+Note: Reset generation
+Time: 0 ps  Iteration: 0  Process: /tb_uart_tx_cfg_tb_uart_tx/stimuli  File: C:/Users/237437/uart/uart.srcs/sim_1/new/uart_tx_tb.vhd
+Note: Send first byte: 0x44
+Time: 100 ns  Iteration: 0  Process: /tb_uart_tx_cfg_tb_uart_tx/stimuli  File: C:/Users/237437/uart/uart.srcs/sim_1/new/uart_tx_tb.vhd
+Note: Send next byte: 0x45
+Time: 395 ns  Iteration: 0  Process: /tb_uart_tx_cfg_tb_uart_tx/stimuli  File: C:/Users/237437/uart/uart.srcs/sim_1/new/uart_tx_tb.vhd
+Note: Send next byte: 0x31
+Time: 685 ns  Iteration: 0  Process: /tb_uart_tx_cfg_tb_uart_tx/stimuli  File: C:/Users/237437/uart/uart.srcs/sim_1/new/uart_tx_tb.vhd
+Note: Stop the clock and hence terminate the simulation
+Time: 975 ns  Iteration: 0  Process: /tb_uart_tx_cfg_tb_uart_tx/stimuli  File: C:/Users/237437/uart/uart.srcs/sim_1/new/uart_tx_tb.vhd

@@ -1,0 +1,53 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Mar  4 17:40:06 2026
+# Process ID         : 8028
+# Current directory  : C:/Users/272015/Desktop/DE1/segment/segment.runs/synth_1
+# Command line       : vivado.exe -log top_segment.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_segment.tcl
+# Log file           : C:/Users/272015/Desktop/DE1/segment/segment.runs/synth_1/top_segment.vds
+# Journal file       : C:/Users/272015/Desktop/DE1/segment/segment.runs/synth_1\vivado.jou
+# Running On         : PC-638
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i3-9100 CPU @ 3.60GHz
+# CPU Frequency      : 3600 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 8423 MB
+# Swap memory        : 3481 MB
+# Total Virtual      : 11905 MB
+# Available Virtual  : 2385 MB
+#-----------------------------------------------------------
+source top_segment.tcl -notrace
+create_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:08 . Memory (MB): peak = 560.820 ; gain = 253.977
+Command: synth_design -top top_segment -part xc7a50ticsg324-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a50ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a50ti'
+INFO: [Device 21-403] Loading part xc7a50ticsg324-1L
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 7496
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1288.977 ; gain = 541.953
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'top_segment' [C:/Users/272015/Desktop/DE1/segment/segment.srcs/sources_1/new/top_segment.vhd:32]
+INFO: [Synth 8-3491] module 'bit2seg' declared at 'C:/Users/272015/Desktop/DE1/segment/segment.srcs/sources_1/new/bit2seg.vhd:9' bound to instance 'display' of component 'bit2seg' [C:/Users/272015/Desktop/DE1/segment/segment.srcs/sources_1/new/top_segment.vhd:45]
+INFO: [Synth 8-638] synthesizing module 'bit2seg' [C:/Users/272015/Desktop/DE1/segment/segment.srcs/sources_1/new/bit2seg.vhd:14]
+INFO: [Synth 8-226] default block is never used [C:/Users/272015/Desktop/DE1/segment/segment.srcs/sources_1/new/bit2seg.vhd:19]
+INFO: [Synth 8-256] done synthesizing module 'bit2seg' (0#1) [C:/Users/272015/Desktop/DE1/segment/segment.srcs/sources_1/new/bit2seg.vhd:14]
+ERROR: [Synth 8-690] width mismatch in assignment; target has 8 bits, source has 7 bits [C:/Users/272015/Desktop/DE1/segment/segment.srcs/sources_1/new/top_segment.vhd:55]
+ERROR: [Synth 8-285] failed synthesizing module 'top_segment' [C:/Users/272015/Desktop/DE1/segment/segment.srcs/sources_1/new/top_segment.vhd:32]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 1405.629 ; gain = 658.605
+---------------------------------------------------------------------------------
+RTL Elaboration failed
+INFO: [Common 17-83] Releasing license: Synthesis
+11 Infos, 0 Warnings, 0 Critical Warnings and 3 Errors encountered.
+synth_design failed
+synth_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 1405.629 ; gain = 844.809
+ERROR: [Common 17-69] Command failed: Synthesis failed - please see the console or run log file for details
+INFO: [Common 17-206] Exiting Vivado at Wed Mar  4 17:40:32 2026...

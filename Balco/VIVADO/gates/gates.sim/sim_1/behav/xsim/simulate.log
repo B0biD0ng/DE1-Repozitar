@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+Note: Test start.
+Time: 0 ps  Iteration: 0  Process: /tb_gates/stimuli  File: C:/Users/270915/VIVADO/gates/gates.srcs/sim_1/new/tb_gates.vhd
+Error: Chyba výstupu XOR (0;0)
+Time: 100 ns  Iteration: 0  Process: /tb_gates/stimuli  File: C:/Users/270915/VIVADO/gates/gates.srcs/sim_1/new/tb_gates.vhd

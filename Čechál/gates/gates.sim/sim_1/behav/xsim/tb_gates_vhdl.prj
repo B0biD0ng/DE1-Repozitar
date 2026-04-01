@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../gates.vhd" \
+"../../../../gates.srcs/sim_1/new/tb_gates.vhd" \
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../demorgan.srcs/sources_1/new/demorgan.vhd" \
+"../../../../demorgan.srcs/sim_1/new/tb_demorgan.vhd" \
+
+# Do not sort compile order
+nosort
